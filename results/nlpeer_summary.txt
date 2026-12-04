@@ -1,0 +1,69 @@
+NLPeer build from /home/Vlada/PycharmProjects/PythonProject3/thesis-bias/data/raw/nlpeer
+dropped identity columns: ['reviewer']
+
+ARR-22: papers 476, paper-versions 952, reviews 684
+    meta.sentences.paper_summary.n                n=   684  mean=5.27  min=1  max=48
+    meta.sentences.summary_of_strengths.n         n=   684  mean=4.64  min=1  max=22
+    meta.sentences.summary_of_weaknesses.n        n=   684  mean=7.50  min=1  max=40
+    meta.sentences.comments,_suggestions_and_typos.n n=   684  mean=7.13  min=0  max=58
+    review_no                                     {0: 364, 1: 220, 2: 83, 3: 17}
+    scores.overall                                {'3.5': 195, '4 = Strong: This paper is of significant interest (for broad or narrow sub-communities), and warrants acceptance in a top-tier *ACL venue if space allows.': 142, '3 = Good: This paper is of interest to the *ACL audience and could be published, but might not be appropriate for a top-tier publication venue. It would likely be a strong paper in a suitable workshop.': 126, '2.5': 66, '4 = This paper represents solid work, and is of significant interest for the (broad or narrow) sub-communities that might build on it.': 44, '3 = Good: This paper makes a reasonable contribution, and might be of interest for some (broad or narrow) sub-communities, possibly with minor revisions.': 39, '2 = Borderline: This paper has some merit, but also significant flaws. It does not warrant publication at top-tier venues, but might still be a good pick for workshops.': 38, '4.5': 18}
+    scores.best_paper                             {'No': 657, 'Maybe': 24, 'Yes': 3}
+    scores.datasets                               {'1 = No usable datasets submitted.': 429, '4 = Useful: I would recommend the new datasets to other researchers or developers for their ongoing work.': 114, '3 = Potentially useful: Someone might find the new datasets useful for their work.': 81, "5 = Enabling: The newly released datasets should affect other people's choice of research or development projects to undertake.": 41, '2 = Documentary: The new datasets will be useful to study or replicate the reported research, although for other purposes they may have limited interest or limited usability. (Still a positive rating)': 19}
+    scores.software                               {'1 = No usable software released.': 327, '3 = Potentially useful: Someone might find the new software useful for their work.': 154, '4 = Useful: I would recommend the new software to other researchers or developers for their ongoing work.': 133, '2 = Documentary: The new software will be useful to study or replicate the reported research, although for other purposes it may have limited interest or limited usability. (Still a positive rating)': 44, "5 = Enabling: The newly released software should affect other people's choice of research or development projects to undertake.": 26}
+    meta.author_identity_guess                    {'1 = I do not have even an educated guess about author identity.': 592, "4 = From an allowed pre-existing preprint or workshop paper, I know/can guess at least one author's name.": 47, "3 = From the contents of the submission itself, I know/can guess at least one author's name.": 38, "2 = From social media/a talk/other informal communication, I know/can guess at least one author's name.": 6, "5 = From a violation of the anonymity-window or other double-blind-submission rules, I know/can guess at least one author's name.": 1}
+    meta.confidence                               {"4 = Quite sure. I tried to check the important points carefully. It's unlikely, though conceivable, that I missed something that should affect my ratings.": 377, "3 =  Pretty sure, but there's a chance I missed something. Although I have a good feel for this area in general, I did not carefully check the paper's details, e.g., the math or experimental design.": 205, '5 = Positive that my evaluation is correct. I read the paper very carefully and am familiar with related work.': 48, "2 =  Willing to defend my evaluation, but it is fairly likely that I missed some details, didn't understand some central points, or can't be sure about the novelty of the work.": 47, '1 = Not my area, or paper is very hard to understand. My evaluation is just an educated guess.': 7}
+    meta.sentences.ethical_concerns.n             {1.0: 63, 2.0: 6, 3.0: 3, 9.0: 1, 0.0: 1}
+    scores.replicability                          {'4 = They could mostly reproduce the results, but there may be some variation because of sample variance or minor variations in their interpretation of the protocol or method.': 263, '3 = They could reproduce the results with some difficulty. The settings of parameters are underspecified or subjectively determined, and/or the training/evaluation data are not widely available.': 150, '5 = They could easily reproduce the results.': 79, "2 = They would be hard pressed to reproduce the results: The contribution depends on data that are simply not available outside the author's institution or consortium and/or not enough details are provided.": 24, '1 = They would not be able to reproduce the results here no matter how hard they tried.': 3}
+    papers by number of versions: {2: 952}
+
+COLING2020: papers 89, paper-versions 172, reviews 112
+    paper_id                                      n=   112  mean=1204.79  min=52  max=2191
+    scores.overall                                n=   112  mean=3.60  min=1  max=5
+    rid                                           n=   112  mean=0.23  min=0  max=2
+    scores.Originality                            n=   112  mean=3.46  min=2  max=5
+    scores.Readability_clarity                    n=   112  mean=4.10  min=2  max=5
+    scores.Relevance                              n=   112  mean=4.65  min=1  max=5
+    scores.Reproducibility                        n=   112  mean=3.75  min=1  max=5
+    scores.Substance                              n=   112  mean=3.29  min=1  max=5
+    meta.REVIEWER_CONFIDENCE                      n=   112  mean=3.64  min=2  max=5
+    meta.sentences.main.n                         n=   112  mean=24.16  min=3  max=83
+    review_no                                     {0: 88, 1: 22, 2: 2}
+    meta.license                                  {'No individual license attached': 112}
+    papers by number of versions: {1: 6, 2: 166}
+
+F1000: papers 4973, paper-versions 7738, reviews 14125
+    meta.sentences.main.n                         n= 14125  mean=16.01  min=0  max=319
+    reviewer.n                                    n= 14125  mean=1.09  min=1  max=5
+    review_no                                     {0: 7235, 1: 5379, 2: 1315, 3: 176, 4: 20}
+    scores.overall                                {'approve': 8255, 'approve-with-reservations': 4866, 'reject': 1004}
+    meta.license                                  {'http://creativecommons.org/licenses/by/4.0/': 14125}
+    papers by number of versions: {1: 2689, 2: 3676, 3: 1056, 4: 196, 5: 90, 6: 24, 7: 7}
+
+PeerRead-ACL2017: papers 136, paper-versions 226, reviews 272
+    paper_id                                      n=   272  mean=388.47  min=12  max=818
+    scores.overall                                n=   272  mean=3.34  min=1  max=5
+    rid                                           n=   272  mean=0.64  min=0  max=2
+    meta.REVIEWER_CONFIDENCE                      n=   272  mean=3.86  min=1  max=5
+    meta.sentences.main.n                         n=   272  mean=27.69  min=3  max=98
+    scores.SUBSTANCE                              n=   272  mean=3.57  min=1  max=5
+    scores.APPROPRIATENESS                        n=   272  mean=4.85  min=2  max=5
+    scores.SOUNDNESS_CORRECTNESS                  n=   272  mean=4.06  min=2  max=5
+    review_no                                     {0: 136, 1: 98, 2: 38}
+    meta.license                                  {'No individual license attached': 272}
+    scores.PRESENTATION_FORMAT                    {'Poster': 146, 'Oral Presentation': 126}
+    papers by number of versions: {1: 46, 2: 180}
+
+PeerRead-CONLL2016: papers 22, paper-versions 33, reviews 39
+    paper_id                                      n=    39  mean=97.21  min=7  max=176
+    scores.overall                                n=    39  mean=3.26  min=1  max=5
+    rid                                           n=    39  mean=0.49  min=0  max=2
+    meta.REVIEWER_CONFIDENCE                      n=    39  mean=3.77  min=2  max=5
+    meta.sentences.main.n                         n=    39  mean=24.08  min=4  max=63
+    scores.SUBSTANCE                              n=    39  mean=3.54  min=1  max=5
+    scores.APPROPRIATENESS                        n=    39  mean=4.82  min=2  max=5
+    scores.SOUNDNESS_CORRECTNESS                  n=    39  mean=3.92  min=2  max=5
+    review_no                                     {0: 22, 1: 15, 2: 2}
+    meta.license                                  {'No individual license attached': 39}
+    scores.PRESENTATION_FORMAT                    {'Poster': 23, 'Oral Presentation': 16}
+    papers by number of versions: {1: 11, 2: 22}

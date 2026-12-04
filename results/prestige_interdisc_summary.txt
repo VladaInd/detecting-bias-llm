@@ -1,0 +1,42 @@
+Prestige (OpenAlex h-index) and strict interdisciplinarity
+
+global top 50 (first 15): ['Harvard University', 'Stanford University', 'Massachusetts Institute of Technology', 'University of California, Berkeley', 'University of Washington', 'National Institutes of Health', 'University of Michigan', 'University of Oxford', 'Centre National de la Recherche Scientifique', 'Howard Hughes Medical Institute', 'Johns Hopkins University', 'University of California, Los Angeles', 'University of Pennsylvania', 'University of Cambridge', 'Columbia University']
+
+== elife: 4938 papers -> data/processed/elife_final.csv
+   h-index known (first/last): 0.865 / 0.866
+   prestige_h median: 708 | IQR 419-1042
+   top50_global: 0.251 | top100_global: 0.371
+   agreement with old journal-based top_hist (both known): 0.888
+   topics known: 1.000
+   n_fields_strong: {0: 434, 1: 4504}
+   n_fields_all: {1: 1653, 2: 2573, 3: 712}
+   other_field_share quantiles (25/50/75/90%): [0.0, 0.0, 0.04, 0.25]
+   interdisc_any (>=2 fields among topics): 0.665 | interdisc_strict (other_field_share >= 0.25): 0.099
+   primary fields: {'Biochemistry, Genetics and Molecular Biology': 1800, 'Neuroscience': 1391, 'Medicine': 920, 'Immunology and Microbiology': 253, 'Agricultural and Biological Sciences': 207, 'Psychology': 82}
+   most frequent top50_global institutions: {'Stanford University': 111, 'University of Oxford': 111, 'University College London': 106, 'Johns Hopkins University': 101, 'University of Cambridge': 94, 'Chinese Academy of Sciences': 92, 'University of California, San Francisco': 85, 'University of Washington': 85}
+
+== scipost: 4672 papers -> data/processed/scipost_final.csv (stats: research journals)
+   h-index known (first/last): 0.930 / 0.931
+   prestige_h median: 662 | IQR 427-978
+   top50_global: 0.211 | top100_global: 0.341
+   agreement with old journal-based top_hist (both known): 0.687
+   topics known: 0.950
+   n_fields_strong: {0.0: 321, 1.0: 3027}
+   n_fields_all: {1.0: 2170, 2.0: 1091, 3.0: 87}
+   other_field_share quantiles (25/50/75/90%): [0.0, 0.0, 0.0, 0.11]
+   interdisc_any (>=2 fields among topics): 0.352 | interdisc_strict (other_field_share >= 0.25): 0.057
+   primary fields: {'Physics and Astronomy': 3544, 'Mathematics': 220, 'Materials Science': 71, 'Computer Science': 50, 'Engineering': 19, 'Biochemistry, Genetics and Molecular Biology': 5}
+   most frequent top50_global institutions: {'University of Oxford': 169, 'Centre National de la Recherche Scientifique': 168, 'University of Cambridge': 74, 'Massachusetts Institute of Technology': 56, 'Harvard University': 54, 'California Institute of Technology': 49, 'Princeton University': 43, 'Boston University': 42}
+
+== f1000: 4951 papers -> data/processed/f1000_final.csv
+   h-index known (first/last): 0.946 / 0.936
+   prestige_h median: 351 | IQR 174-747
+   top50_global: 0.132 | top100_global: 0.192
+   agreement with old journal-based top_hist (both known): 0.833
+   topics known: 1.000
+   n_fields_strong: {0: 401, 1: 4550}
+   n_fields_all: {1: 1796, 2: 2138, 3: 1017}
+   other_field_share quantiles (25/50/75/90%): [0.0, 0.0, 0.04, 0.25]
+   interdisc_any (>=2 fields among topics): 0.637 | interdisc_strict (other_field_share >= 0.25): 0.099
+   primary fields: {'Medicine': 1903, 'Biochemistry, Genetics and Molecular Biology': 892, 'Social Sciences': 361, 'Agricultural and Biological Sciences': 244, 'Neuroscience': 182, 'Computer Science': 163}
+   most frequent top50_global institutions: {'Centre National de la Recherche Scientifique': 85, 'University College London': 69, 'University of Oxford': 66, 'Johns Hopkins University': 60, 'University of Cambridge': 60, 'The University of Melbourne': 56, 'Washington University in St. Louis': 52, 'National Institutes of Health': 49}

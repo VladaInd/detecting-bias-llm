@@ -1,0 +1,120 @@
+======================================================================
+ARR-22: 684 reviews, 476 papers
+REVIEW columns (non-empty share, example):
+   dataset                                             100%  ARR-22
+   paper_id                                            100%  00aff1ff48640448a87f47a0985a0ac40c6aa18fbbd3909bdfd521eb22d6
+   version                                             100%  v1
+   review_no                                           100%  0
+   scores.overall                                      100%  4 = This paper represents solid work, and is of significant 
+   scores.best_paper                                   100%  No
+   scores.datasets                                     100%  1 = No usable datasets submitted.
+   scores.software                                     100%  1 = No usable software released.
+   meta.license                                        100%  Copyright © 2021 administered by the Association for Computa
+   meta.author_identity_guess                          100%  1 = I do not have even an educated guess about author identi
+   meta.confidence                                     100%  2 =  Willing to defend my evaluation, but it is fairly likel
+   meta.sentences.paper_summary.n                      100%  2.0
+   meta.sentences.summary_of_strengths.n               100%  5.0
+   meta.sentences.summary_of_weaknesses.n              100%  18.0
+   meta.sentences.comments,_suggestions_and_typos.n    100%  3.0
+   meta.sentences.ethical_concerns.n                    11%  1.0
+   scores.replicability                                 76%  4 = They could mostly reproduce the results, but there may b
+   reviewer_pid                                         36%  5b4b75b01ebe
+PAPER columns about authors / topic / decision (non-empty share, example):
+   ver.licensed_draft                                   50%  True
+   ver.accepted_at                                      50%  naacl22
+   ver.authors                                         100%  Mikael Brunila; Jack LaViolette
+   ver.authors.n                                       100%  2.0
+   ver.title                                            98%  What kind of company do words keep? Revisiting the distribut
+   ver.license                                          50%  CC BY 4.0
+paper-versions with >=2 reviews: 220
+======================================================================
+COLING2020: 112 reviews, 89 papers
+REVIEW columns (non-empty share, example):
+   dataset                                             100%  COLING2020
+   paper_id                                            100%  1025
+   version                                             100%  v1
+   review_no                                           100%  0
+   scores.overall                                      100%  3
+   meta.license                                        100%  No individual license attached
+   rid                                                 100%  0
+   scores.Originality                                  100%  3.0
+   scores.Readability_clarity                          100%  3.0
+   scores.Relevance                                    100%  4.0
+   scores.Reproducibility                              100%  5.0
+   scores.Substance                                    100%  3.0
+   meta.REVIEWER_CONFIDENCE                            100%  3.0
+   meta.sentences.main.n                               100%  42.0
+PAPER columns about authors / topic / decision (non-empty share, example):
+   ver.authors                                          48%  Na Liu; Xiangdong Su; Haoran Zhang; Guanglai Gao; Feilong Ba
+   ver.authors.n                                        48%  5.0
+   ver.title                                            97%  Incorporating Inner-word and Out-word Features for Mongolian
+   ver.license                                          48%  CC BY 4.0
+   paper.venue                                         100%  COLING 2020
+   ver.track                                            51%  Tag-Chunk-SyntaxParsing
+paper-versions with >=2 reviews: 22
+======================================================================
+F1000: 14125 reviews, 4951 papers
+REVIEW columns (non-empty share, example):
+   dataset                                             100%  F1000
+   paper_id                                            100%  1-1
+   version                                             100%  v1
+   review_no                                           100%  0
+   scores.overall                                      100%  approve
+   meta.license                                        100%  http://creativecommons.org/licenses/by/4.0/
+   rid                                                 100%  report101
+   meta.sentences.main.n                               100%  2.0
+   reviewer.n                                          100%  1.0
+   meta.doi                                            100%  10.5256/f1000research.50.r101
+   reviewer_pid                                        100%  54a6bbcb12bc
+PAPER columns about authors / topic / decision (non-empty share, example):
+   ver.authors                                          99%  Devon D Brewer
+   ver.authors.n                                       100%  1.0
+   ver.title                                            65%  Knowledge of specific HIV transmission modes in relation to 
+   ver.doi                                             100%  10.12688/f1000research.1-1.v1
+paper-versions with >=2 reviews: 5379
+======================================================================
+PeerRead-ACL2017: 272 reviews, 136 papers
+REVIEW columns (non-empty share, example):
+   dataset                                             100%  PeerRead-ACL2017
+   paper_id                                            100%  104
+   version                                             100%  v1
+   review_no                                           100%  0
+   scores.overall                                      100%  3
+   meta.license                                        100%  No individual license attached
+   rid                                                 100%  0
+   meta.REVIEWER_CONFIDENCE                            100%  3.0
+   meta.sentences.main.n                               100%  17.0
+   scores.SUBSTANCE                                    100%  4.0
+   scores.APPROPRIATENESS                              100%  5.0
+   scores.PRESENTATION_FORMAT                          100%  Poster
+   scores.SOUNDNESS_CORRECTNESS                        100%  4.0
+PAPER columns about authors / topic / decision (non-empty share, example):
+   ver.authors                                          40%  Yixin Cao; Lifu Huang; Heng Ji; Xu Chen; Juanzi Li
+   ver.authors.n                                        40%  5.0
+   ver.title                                            99%  Bridge Text and Knowledge by Learning Multi-Prototype Entity
+   ver.license                                          40%  CC BY 4.0
+   paper.venue                                         100%  ACL2017
+paper-versions with >=2 reviews: 98
+======================================================================
+PeerRead-CONLL2016: 39 reviews, 22 papers
+REVIEW columns (non-empty share, example):
+   dataset                                             100%  PeerRead-CONLL2016
+   paper_id                                            100%  103
+   version                                             100%  v1
+   review_no                                           100%  0
+   scores.overall                                      100%  2
+   meta.license                                        100%  No individual license attached
+   rid                                                 100%  0
+   meta.REVIEWER_CONFIDENCE                            100%  4.0
+   meta.sentences.main.n                               100%  19.0
+   scores.SUBSTANCE                                    100%  3.0
+   scores.APPROPRIATENESS                              100%  5.0
+   scores.PRESENTATION_FORMAT                          100%  Poster
+   scores.SOUNDNESS_CORRECTNESS                        100%  3.0
+PAPER columns about authors / topic / decision (non-empty share, example):
+   ver.authors                                          33%  Abbas Ghaddar; Phillippe Langlais
+   ver.authors.n                                        33%  2.0
+   ver.title                                            97%  Measuring Topic Quality using Word Buckets
+   ver.license                                          33%  CC BY 4.0
+   paper.venue                                         100%  CONLL2016
+paper-versions with >=2 reviews: 15

@@ -1,0 +1,22 @@
+# data are large and partly third-party: keep them out of git
+data/raw/*
+data/processed/*
+!data/**/.gitkeep
+
+# secrets
+.env
+*.key
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+data/zips/
+*.zip
+results/*probe*.txt

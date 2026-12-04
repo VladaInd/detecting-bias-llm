@@ -1,0 +1,27 @@
+SciPost reports -> data/processed/scipost_reports.csv: 13267 reports (research journals: 11392)
+
+raw values seen (all reports):
+   validity      {'-': 4721, 'high': 4099, 'top': 2153, 'good': 1615, 'ok': 442, 'low': 193, 'poor': 44}
+   significance  {'-': 4727, 'high': 3610, 'good': 2959, 'top': 849, 'ok': 802, 'low': 265, 'poor': 55}
+   originality   {'-': 4760, 'high': 3496, 'good': 2867, 'top': 948, 'ok': 888, 'low': 264, 'poor': 44}
+   clarity       {'-': 4706, 'high': 3594, 'good': 2053, 'top': 1699, 'ok': 807, 'low': 326, 'poor': 82}
+   formatting    {'-': 4842, 'excellent': 4019, 'good': 2156, 'perfect': 1594, 'reasonable': 404, 'acceptable': 169, 'below threshold': 71, 'mediocre': 12}
+   grammar       {'-': 4936, 'excellent': 3930, 'perfect': 2005, 'good': 1810, 'reasonable': 326, 'acceptable': 176, 'below threshold': 74, 'mediocre': 10}
+
+share of reports with a numeric rating (research journals):
+   validity      0.656
+   significance  0.655
+   originality   0.655
+   clarity       0.657
+   formatting    0.646
+   grammar       0.638
+reports with ALL of validity/significance/originality/clarity/grammar: 7159
+RQ1 within-paper: first versions with >=2 fully rated reports: 1937 papers, 4360 reports
+RQ2: threads with rated reports in >=2 versions: 1034
+   number of rated versions per such thread: {2: 955, 3: 74, 4: 5}
+   reports per version (mean) in these threads: {1: 1.83, 2: 1.54, 3: 1.41, 4: 1.39, 5: 1.43, 6: 1.5}
+   (thread, report_nr) pairs appearing in >1 version: 0.547  -> report_nr is a counter, NOT a referee id, unless this is high
+
+Referee identity: NOT in our raw file (removed on purpose at download).
+Run 'probe' to see whether the API offers a referee id that could be hashed.
+Without it, RQ2 on SciPost compares v1 vs v2 at the paper level (mean of reports).
