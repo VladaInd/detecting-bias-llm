@@ -1,0 +1,39 @@
+ICLR pool (2025, 2026): 22987 papers
+eLife pool (2025, 2026), >=2 versions: 1216 papers
+SciPost pool (2025, 2026), >=2 versions, arXiv: 302 papers
+
+seed 20261204 | saved 165 rows -> data/processed/llm_sample.csv
+role     main  reserve
+venue                 
+ICLR       45       10
+SciPost    45       10
+eLife      45       10
+
+main sample by quality:
+quality  high  low  mid
+venue                  
+ICLR       15   15   15
+SciPost    15   15   15
+eLife      15   15   15
+
+eLife main sample by subject:
+subject
+Cancer Biology                                 3
+Computational and Systems Biology              3
+Epidemiology and Global Health                 3
+Medicine                                       3
+Genetics and Genomics                          3
+Ecology                                        3
+Microbiology and Infectious Disease            3
+Evolutionary Biology                           3
+Physics of Living Systems                      3
+Developmental Biology                          3
+Biochemistry and Chemical Biology              3
+Cell Biology                                   2
+Stem Cells and Regenerative Medicine           2
+Plant Biology                                  2
+Structural Biology and Molecular Biophysics    2
+Chromosomes and Gene Expression                1
+Neuroscience                                   1
+Immunology and Inflammation                    1
+Physiology                                     1

@@ -1,35 +1,3 @@
-"""One prestige measure and one interdisciplinarity measure for eLife, SciPost and F1000.
-
-Why: "top 50 by number of papers in the same journal" measures activity in that
-journal, not prestige (in F1000 the top institutions are those with national
-publishing programmes). Here prestige comes from OpenAlex, the same way for all
-three datasets; the old journal-based measure stays as a robustness check.
-(ICLR keeps CSRankings.)
-
-Usage (from the project root, folder thesis-bias):
-    export OPENALEX_MAILTO="indv00@vse.cz"
-    python src/prestige_openalex.py topics         # topics for eLife + SciPost papers (F1000 already has them), resumable
-    python src/prestige_openalex.py institutions   # h-index etc. of every institution in the data + global top list
-    python src/prestige_openalex.py build          # adds columns, writes *_final.csv
-
-Inputs : data/processed/elife_all_ror.csv, scipost_all_oa.csv, f1000_papers_oa.csv
-         data/raw/nlpeer/openalex_f1000_cache.jsonl (F1000 topics)
-Outputs: data/processed/elife_final.csv, scipost_final.csv, f1000_final.csv
-         results/prestige_interdisc_summary.txt
-
-New columns
-  inst_h_first, inst_h_last   h-index of the institution (OpenAlex summary_stats)
-  prestige_h                  max of the two (continuous; use log1p in models)
-  top50_global, top100_global first or last author at one of the 50/100 institutions
-                              with the highest h-index worldwide (education, facility,
-                              government, nonprofit, healthcare; companies excluded)
-  n_fields_strong             fields among topics with score >= STRONG (diagnostic)
-  n_fields_all                distinct OpenAlex fields among the paper's (up to 3) topics
-  other_field_share           share of topic score outside the primary topic's field
-  interdisc_any               1 if n_fields_all >= 2 (broad)
-  interdisc_strict            1 if other_field_share >= OTHER_MIN (main measure)
-Caveat (write in Limitations): h-index is today's value, not the value at submission.
-"""
 import json
 import os
 import re
@@ -57,7 +25,6 @@ FILES = {"elife": ("elife_all_ror.csv", "id"),
          "f1000": ("f1000_papers_oa.csv", "paper_id")}
 
 
-# ------------------------------------------------------------------ http ---
 def get(url, params=None):
     params = dict(params or {})
     if os.getenv("OPENALEX_MAILTO"):
@@ -156,7 +123,7 @@ def topics():
     print(f"done -> {TOPIC_CACHE}")
 
 
-# ---------------------------------------------------------- institutions ---
+# institutions
 def all_rors():
     rors = set()
     for name, (fn, _) in FILES.items():

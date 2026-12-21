@@ -1,0 +1,17 @@
+\begin{table}[!htb]
+\caption{Human review datasets used in this thesis}
+\label{tab:datasets}
+\centering\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.6cm}>{\raggedright\arraybackslash}p{2.2cm}lrrrrrr@{}}
+\toprule
+\textbf{Dataset} & \textbf{Field} & \textbf{Years} & \textbf{Papers} & \textbf{Reviews} & \textbf{Inst.} & \textbf{Top 50} & \textbf{Engl.} & \textbf{Interd.} \\
+\midrule
+ICLR & Machine learning & 2018--2026 & 42{,}253 & 161{,}400 & 100\% & -- & 56\% & -- \\
+eLife & Biology & 2022--2026 & 4{,}938 & 10{,}970 & 88\% & 25\% & 53\% & 10\% \\
+SciPost & Physics & 2016--2026 & 3{,}526 & 11{,}392 & 94\% & 21\% & 34\% & 6\% \\
+F1000 & Medicine, biology & 2012--2022 & 4{,}951 & 14{,}125 & 97\% & 13\% & 49\% & 10\% \\
+NLPeer (COLING, ACL, CoNLL, ARR) & NLP & 2016--2022 & 610 & 1{,}107 & -- & -- & -- & -- \\
+\bottomrule
+\multicolumn{9}{p{14cm}}{\footnotesize\textit{Note:} Inst. = institution of first or last author identified; Top 50 = first or last author at one of the 50 institutions with the highest OpenAlex h-index (ICLR: CSRankings top 50, reported separately); Engl. = last author in a country with English as an official language; Interd. = at least 25\% of the topic weight outside the primary field. SciPost: research journals only. Reviews for eLife = public reviews; for SciPost = referee reports.}
+\end{tabular}
+\end{table}
